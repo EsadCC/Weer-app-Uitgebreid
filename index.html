@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Weer App V2</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<h1>🌦️ Weer App V2</h1>
+
+<div class="top-bar">
+    <input type="text" id="stadInput" placeholder="Zoek een stad">
+    <button id="weerKnop">Haal Weer Op</button>
+    <button id="favorietKnop">⭐ Favoriet</button>
+    <button id="darkModeKnop">🌙 Dark</button>
+</div>
+
+<div class="favorieten-box">
+    <strong>Favorieten</strong>
+    <div id="favorieten"></div>
+</div>
+
+<div id="weerKaart" class="kaart hidden">
+    <h2 id="stadNaam"></h2>
+
+    <div class="temp">
+        <span id="temperatuur"></span>°C
+        <div class="gevoel">
+            Gevoelstemperatuur: <span id="gevoelTemp"></span>°C
+        </div>
+    </div>
+
+    <img id="icoon">
+
+    <div class="details">
+        <p>💨 Wind: <span id="wind"></span> km/u</p>
+        <p>💧 Lucht: <span id="lucht"></span>%</p>
+        <p>🌅 Zonsopgang: <span id="zonsopgang"></span></p>
+        <p>🌇 Zonsondergang: <span id="zonsondergang"></span></p>
+    </div>
+
+    <p id="beschrijving"></p>
+</div>
+
+<div class="kaart hidden">
+    <h3>Weersverwachting</h3>
+    <div id="forecast"></div>
+</div>
+
+<div class="kaart hidden">
+    <h3>Temperatuur komende uren</h3>
+    <canvas id="tempGrafiek"></canvas>
+</div>
+
+</body>
+</html>

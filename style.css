@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    text-align: center;
+    padding: 30px;
+}
+
+.top-bar input,
+.top-bar button {
+    padding: 10px;
+    margin: 5px;
+}
+
+.kaart,
+.favorieten-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 700px;
+}
+
+.hidden {
+    display: none;
+}
+
+.temp {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.gevoel {
+    font-size: 14px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#icoon {
+    width: 80px;
+}
+
+#forecast {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.dag {
+    background: #f8fafc;
+    padding: 10px;
+    border-radius: 10px;
+    width: 120px;
+}
+
+.dark {
+    background: #0f172a;
+    color: white;
+}
+
+.dark .kaart,
+.dark .favorieten-box {
+    background: #1e293b;
+}
+
+.dark .dag {
+    background: #0f172a;
+    
+    color: white;
+}
+
+.dark canvas {
+    background: #0f172a;
+    border-radius: 10px;
+    padding: 10px;
+}
